@@ -1,0 +1,48 @@
+# Configuración principal de la Fábrica de Shorts
+# Las rutas relativas se resuelven desde la raíz del proyecto.
+
+language: es                 # idioma de subtítulos y metadatos
+daily_target: 10             # Shorts terminados por día
+
+paths:
+  media_root: media          # en el Mac puede ser ~/Desktop/claude/media
+  db: data/factory.db
+  logs: logs
+
+ingest:
+  protect_originals: true    # quita permisos de escritura a los originales
+  require_license: true      # sin licencia declarada no se ingiere
+  allowed_licenses: [own, licensed, cc-by, cc0, public-domain, youtube-audio-library]
+  video_extensions: [.mp4, .mov, .m4v, .mkv, .avi, .webm, .mts]
+  proxy_height: 480          # proxy ligero para análisis
+  analysis_audio_rate: 16000 # WAV mono para Whisper/librosa
+
+output:
+  width: 1080
+  height: 1920
+  fps: 30
+  max_duration_s: 60
+  min_duration_s: 15
+  audio_bitrate: 320k
+  audio_rate: 48000
+  loudness_lufs: -14
+  true_peak_db: -1
+
+encoder:
+  # auto: h264_videotoolbox en macOS (Intel T2 / Apple Silicon), libx264 en otros
+  video: auto
+  videotoolbox_bitrate: 12M
+  x264_crf: 18
+  x264_preset: medium
+
+performance:
+  # MacBook Pro 2019 Intel: 2 renders en paralelo es el punto óptimo
+  # (FFmpeg ya usa varios hilos por proceso). "auto" = núcleos físicos / 3.
+  render_workers: auto
+  analysis_workers: 2
+  whisper_model: small       # small: buena precisión en español en CPU Intel
+  whisper_compute_type: int8
+
+publish:
+  default_privacy: private   # nunca "public" sin aprobación explícita
+  require_approval: true

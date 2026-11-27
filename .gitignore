@@ -12,3 +12,17 @@ out/
 renders/
 *.log
 .DS_Store
+
+# Fábrica de Shorts: medios y datos locales (nunca a git)
+media/**
+!media/**/
+!media/**/.gitkeep
+data/*.db
+data/*.db-*
+logs/*
+!logs/.gitkeep
+config/.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
