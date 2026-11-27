@@ -1,0 +1,14 @@
+# Dependencias (se regeneran con: npm install)
+node_modules/
+
+# Secretos y variables de entorno
+.env
+.env.*
+*.pem
+*.key
+
+# Renders y temporales
+out/
+renders/
+*.log
+.DS_Store
