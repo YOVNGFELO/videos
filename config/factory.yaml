@@ -1,48 +1,88 @@
-# Configuración principal de la Fábrica de Shorts
-# Las rutas relativas se resuelven desde la raíz del proyecto.
+# Configuración principal — YOVNGFELO Shorts Factory
+# Rutas relativas = relativas a la raíz del proyecto.
+# Para ajustes solo de tu Mac crea config/factory.local.yaml (no se sube a git).
 
-language: es                 # idioma de subtítulos y metadatos
-daily_target: 10             # Shorts terminados por día
+language: es
+timezone: America/Bogota
+daily_target: 10
 
 paths:
-  media_root: media          # en el Mac puede ser ~/Desktop/claude/media
+  media_root: media          # en el Mac: ~/Desktop/claude/media (o dejar relativo)
   db: data/factory.db
   logs: logs
+  daily: daily               # informes diarios, briefs y guiones
+  secrets: config/secrets    # client_secret.json y token OAuth (fuera de git)
+
+rights:
+  # Tipos de licencia aceptados. Sin licencia declarada, nada entra en producción.
+  allowed_licenses: [own, catalog, licensed, cc0, cc-by, public-domain, youtube-audio-library]
+  # Fuentes que JAMÁS se usan como material audiovisual (solo investigación/análisis)
+  research_only_kinds: [reference, third_party]
+  # Términos que obligan a revisión manual si aparecen como origen de material
+  blocked_source_terms: [tiktok.com, instagram.com, youtube.com/watch, netflix, hbo, disney]
 
 ingest:
   protect_originals: true    # quita permisos de escritura a los originales
-  require_license: true      # sin licencia declarada no se ingiere
-  allowed_licenses: [own, licensed, cc-by, cc0, public-domain, youtube-audio-library]
   video_extensions: [.mp4, .mov, .m4v, .mkv, .avi, .webm, .mts]
-  proxy_height: 480          # proxy ligero para análisis
-  analysis_audio_rate: 16000 # WAV mono para Whisper/librosa
+  audio_extensions: [.wav, .mp3, .m4a, .aac, .flac, .aiff]
+  image_extensions: [.jpg, .jpeg, .png, .webp]
+  proxy_height: 480
+  analysis_audio_rate: 16000
 
 output:
   width: 1080
   height: 1920
   fps: 30
-  max_duration_s: 60
-  min_duration_s: 15
+  min_duration_s: 8
+  max_duration_s: 59
   audio_bitrate: 320k
   audio_rate: 48000
   loudness_lufs: -14
-  true_peak_db: -1
+  true_peak_db: -1.0
+  music_bed_db: -18          # música de fondo bajo voz
+
+style:
+  font: Montserrat-ExtraBold # se busca en media/assets/fonts y en el sistema
+  font_fallback: DejaVu Sans
+  subtitle_size: 92
+  subtitle_primary: "&H00FFFFFF"   # blanco (formato ASS BGR)
+  subtitle_highlight: "&H0000E5FF" # amarillo
+  subtitle_outline: 6
+  subtitle_margin_v: 520           # zona segura sobre la UI de Shorts
+  words_per_caption: 3
+  zoom_punch: 1.12                 # zoom en momentos fuertes
+  hook_text_seconds: 2.5
 
 encoder:
-  # auto: h264_videotoolbox en macOS (Intel T2 / Apple Silicon), libx264 en otros
-  video: auto
-  videotoolbox_bitrate: 12M
+  video: auto                # auto | h264_videotoolbox | libx264
+  videotoolbox_bitrate: 14M
   x264_crf: 18
   x264_preset: medium
 
 performance:
-  # MacBook Pro 2019 Intel: 2 renders en paralelo es el punto óptimo
-  # (FFmpeg ya usa varios hilos por proceso). "auto" = núcleos físicos / 3.
-  render_workers: auto
-  analysis_workers: 2
-  whisper_model: small       # small: buena precisión en español en CPU Intel
+  render_workers: 2          # MacBook Pro 2019 Intel: 2 en paralelo
+  whisper_model: small
   whisper_compute_type: int8
 
+research:
+  max_items_per_source: 25
+  lookback_hours: 48
+  ideas_per_day: 20
+  selected_per_day: 10
+  # Cuota YouTube Data API: 10.000 unidades/día. search.list = 100 c/u.
+  youtube_search_budget_units: 2500
+
 publish:
-  default_privacy: private   # nunca "public" sin aprobación explícita
-  require_approval: true
+  default_privacy: private
+  require_approval: true     # true durante pruebas. Ver docs/AUTOPUBLICACION.md
+  auto_publish: false        # solo se activa con tu autorización
+  slots: ["08:30", "10:00", "11:30", "13:00", "14:30", "16:00", "17:30", "19:00", "20:30", "22:00"]
+  made_for_kids: false
+  category_id: "10"          # Música
+  quota_units_per_upload: 1600
+  daily_quota_units: 10000
+
+learning:
+  snapshot_hours: [24, 72, 168]
+  explore_slots: 3           # de 10 plazas, 3 para probar formatos nuevos
+  prior_strength: 3

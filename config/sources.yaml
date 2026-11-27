@@ -1,0 +1,47 @@
+# Fuentes de investigación diaria. SOLO para descubrir temas: nunca se descarga ni se
+# reutiliza material audiovisual de estas fuentes.
+
+# Canales del mismo nicho (vidIQ similar_channels, 2026-11-27). Se leen sus subidas
+# recientes (playlistItems: 1 unidad de cuota por canal) para ver qué temas crecen.
+competitors:
+  - {id: UCU4nFgU-ZYiZG6-w4AZsO2A, name: "News Trap", subs: 203000}
+  - {id: UCnXSRkjjrIKOHkXDa9mdZyA, name: "FlowTv___", subs: 175000}
+  - {id: UCptI_UpqJ0e-jmUWkDucPEA, name: "Flint", subs: 159000}
+  - {id: UCAUcLSseATlSOZKi26915Gw, name: "Trap News 4K", subs: 73100}
+  - {id: UCuwPHv3xMSd1Oj4FRammAEg, name: "Muzikali News", subs: 181000}
+  - {id: UChF70wIeMGkSBs_l2OOSd_A, name: "ReggaetonColombiano", subs: 245000}
+  - {id: UCxNy7mY3eAxhmq2uXxp352Q, name: "MalianteoTv", subs: 33900}
+  - {id: UC7OV1hWpe2x_-au3mZPU_7Q, name: "Hexson", subs: 32400}
+  - {id: UC2gKtX7v5ERPlcRG8wSbVJA, name: "manbafl", subs: 35100}
+  - {id: UCqzlUdshHTpAJZgEOp8ZdxA, name: "Los Elegidos Inc", subs: 99600}
+  - {id: UCGsO7417zYFLo1MK_H0m9fQ, name: "Flow Miami", subs: 87800}
+  - {id: UC8kppGmRQQc00sjotC_FFZQ, name: "Noise Colectivo", subs: 73500}
+
+# Búsquedas de noticias (Google News RSS, gratis). {q} se sustituye por cada consulta.
+news_rss_template: "https://news.google.com/rss/search?q={q}&hl=es-419&gl=US&ceid=US:es-419"
+news_queries:
+  - "Jay Wheeler"
+  - "Zhamira Zambrano"
+  - "Anuel AA"
+  - "Arcángel"
+  - "Nicky Jam"
+  - "Ovi rapero"
+  - "Bad Bunny"
+  - "Myke Towers"
+  - "Almighty rapero"
+  - "Luar La L"
+  - "reggaeton polémica"
+  - "trap latino lanzamiento"
+  - "Daddy Yankee"
+  - "Eladio Carrión"
+
+# Feeds RSS directos adicionales (medios de música urbana). Añade los que sigas.
+rss_feeds: []
+
+# Búsquedas en YouTube (100 unidades c/u; el presupuesto está en factory.yaml)
+youtube_queries:
+  - "Jay Wheeler"
+  - "Anuel"
+  - "Arcángel"
+  - "reggaeton noticias"
+  - "trap latino"

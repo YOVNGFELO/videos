@@ -1,0 +1,154 @@
+# PERFIL EDITORIAL PERMANENTE — YOVNGFELO
+# Fuente: vidIQ (2026-11-27). Se actualiza con `factory channel sync` + `factory learn`.
+# Nada de este archivo es inventado: las cifras vienen de vidIQ/YouTube API.
+
+channel:
+  id: UC2mCJy36DMd0zUEr0wTfNXA
+  handle: "@yovngfelo"
+  title: YOVNGFELO
+  country: CO
+  language: es
+  snapshot_2026_11_27:
+    subscribers: 170000
+    views: 144597533
+    videos: 1173
+    subs_mid_october: 97600
+    shorts_per_day_recent: 12
+  notes:
+    - "El 2026-07-11 el propietario eliminó 245 vídeos (decisión propia, no copyright)."
+    - "El crecimiento oct-nov 2026 viene casi solo de Shorts."
+
+editorial_line: >
+  Cultura urbana latina (reggaetón y trap de Puerto Rico, Colombia y México):
+  momentos, anécdotas, polémicas y humor de artistas urbanos, la vida de Jay Wheeler
+  y su familia, historias de la industria, y el catálogo musical underground del canal.
+
+# Entidades del nicho: la investigación diaria SOLO busca dentro de este universo.
+entities:
+  core_artists: [Jay Wheeler, Zhamira Zambrano, Aiunii, Conep]
+  urban_artists: [Anuel AA, Ovi, Arcángel, Nicky Jam, Daddy Yankee, Bad Bunny, Luar La L,
+                  Myke Towers, Almighty, Héctor el Father, Karol G, Santa Fe Clan,
+                  Baby Alien, Eladio Carrión, Farruko, Cosculluela, Lary Over, Bryant Myers,
+                  El Alfa, Darell, Naldo]
+  catalog_artists: [Yovngchimi, Cdobleta, Hades66, Nnnandooo, Xabdiell, Jeyyff, Midnvght,
+                    Ankhal, Sosathug, Dei V, Persy, GeezyDee, Abdrieloo, Liiro Demon, Jozzu,
+                    Mvchoo23, Kris R, Animalts, Yovngmanota, YOVNGFELO]
+  # Formas en que aparecen en títulos/noticias (se comparan sin espacios ni tildes)
+  aliases:
+    Jay Wheeler: [jaywheeler, jhaywheeler, jhay wheeler, jaywheelerpr, wheeler]
+    Zhamira Zambrano: [zhamira, zamirazambrano]
+    Aiunii: [aiuni, aiunni, babyaiunii]
+    Conep: [conepmusic]
+    Anuel AA: [anuel, anuelaa]
+    Arcángel: [arcangel]
+    Ovi: [ovi rapero, victor mendivil, victormendivil]
+    Almighty: [almighty]
+    Héctor el Father: [hectorelfather]
+    Luar La L: [luarlal]
+    Santa Fe Clan: [santafeclan, sanfeclan]
+    Yovngchimi: [yovngchimi, young chimi]
+    Cdobleta: [cdobleta, freecdobleta]
+    Hades66: [hades 66]
+  keywords: [reggaeton, trap latino, música urbana, Puerto Rico, Colombia, México,
+             lanzamiento, remix, concierto, entrevista, polémica, tiraera, colaboración]
+
+# Formatos PRODUCIBLES (respetan derechos). La fábrica solo genera estos.
+formats:
+  urban_news:
+    label: "Noticia/polémica urbana narrada"
+    description: "Comentario editorial original sobre una noticia real del nicho. Voz propia o sintética, gráficos y texto propios, SIN imágenes ajenas."
+    material: [voice, own_graphics, catalog_bg]
+    duration_s: [15, 35]
+    hook: "nombre del artista + conflicto/sorpresa en los 2 primeros segundos"
+  industry_story:
+    label: "Historia de la industria"
+    description: "Anécdota verificada (fuente citada) contada con ritmo rápido."
+    material: [voice, own_graphics]
+    duration_s: [25, 50]
+    hook: "dato sorprendente o pregunta"
+  catalog_snippet:
+    label: "Fragmento del catálogo"
+    description: "La mejor parte (drop/hook) de un tema del catálogo autorizado con letra animada."
+    material: [catalog]
+    duration_s: [12, 30]
+    hook: "arranca directamente en el drop"
+  catalog_versus:
+    label: "¿Cuál es mejor? (catálogo)"
+    description: "Dos fragmentos del catálogo enfrentados, pregunta a la audiencia."
+    material: [catalog]
+    duration_s: [15, 30]
+    hook: "¿Cuál es mejor? 1 o 2"
+  own_clip:
+    label: "Momento de material propio"
+    description: "Fragmento destacado detectado automáticamente en tus vídeos/grabaciones."
+    material: [own]
+    duration_s: [10, 25]
+    hook: "el momento fuerte primero"
+  core_series:
+    label: "CORE (serie numerada)"
+    description: "Recopilación rápida de momentos de material propio o catálogo, numerada."
+    material: [own, catalog]
+    duration_s: [30, 59]
+    hook: "corte más fuerte primero"
+  meme_pov:
+    label: "Meme 'Yo cuando…'"
+    description: "Texto POV + material propio o del catálogo."
+    material: [own, catalog]
+    duration_s: [8, 20]
+    hook: "texto POV en pantalla desde el frame 0"
+
+# Formatos HISTÓRICOS del canal (rendimiento observado) — NO producibles con material ajeno.
+# Se usan solo como referencia de temas, ritmo y estructura de títulos.
+observed_benchmarks:
+  artist_moment_clip:   # momentos de artistas con material de terceros
+    examples:
+      - {id: 30BIMkqA0g0, title: "BABY ALIEN MANEJA EL FERRARI DE OVI", views: 14851231, dur_s: 19}
+      - {id: xzb4Y1xFyQk, title: "¡ANUEL CASI SE VA A LOS PUÑOS!", views: 14611114, dur_s: 11}
+      - {id: 1gQ21a6E-Ls, title: "LIL PUMP Ignora A ARCÁNGEL Y JHAY WHEELER", views: 3354349, dur_s: 16}
+      - {id: PEVQPsFfgwY, title: "El dia que ALMIGHTY se dio cuenta que estaba en un concierto", views: 2512814, dur_s: 17}
+  jay_wheeler_family:
+    examples:
+      - {id: 1GzMCJphfgo, title: "YO TRATANDO DE DECIRLE A MI MUJER LO QUE QUIERO DISIMULADAMENTE", views: 2340351, dur_s: 17}
+      - {id: 7iqrIIofjhA, title: "El PEPINO bueno para la memoria", views: 1720131, dur_s: 19}
+      - {id: 28ASfZuPXqs, title: "Aiunii core", views: 1612969, dur_s: 59}
+    recent_5d_range_views: [861, 480316]
+  core_compilation:
+    examples:
+      - {id: 3Jgp84rCKkw, title: "MEXICO CORE", views: 2864297, dur_s: 47}
+      - {id: kw4z9MIoNtc, title: "SANTA FE CLAN CORE", views: 1489996, dur_s: 136}
+      - {id: KkNkNrRWO3Q, title: "Perú Sin Contexto", views: 953660, dur_s: 32}
+  movie_quote:
+    examples:
+      - {id: 23OdFv23Rmw, title: "Frase de The Town (2010)", views: 4180950, dur_s: 21}
+      - {id: DGPhr97cmUY, title: "Notorious (2009) | Big le dio una lección al profesor", views: 3002626, dur_s: 59}
+  industry_story:
+    examples:
+      - {id: ruuJBSrRYC8, title: "Antes de ser compañeros, Nicky Jam era fanático de Daddy Yankee", views: 2486961, dur_s: 108}
+      - {id: dImazW30h_4, title: "Héctor el Father humilló a Daddy Yankee", views: 608364, dur_s: 65}
+  underperformers:
+    - {id: C4GtTCAPXNM, title: "LA HISTORIA DE CDOBLETA", views: 1374, dur_s: 77, note: "storytelling de artista underground"}
+    - {id: fdRJwzyzKls, title: "Que opinas? motivacion", views: 7601, dur_s: 24, note: "reflexión fuera de nicho"}
+  catalog_long_top:
+    - {id: LkAH-zO5Hvg, title: "ANUEL AA ❌ YOVNGCHIMI ❌ CDOBLETA - AMIRI", views: 2300356}
+    - {id: U9MTu9FxHbk, title: "HADES 66 ❌ YOVNGCHIMI ❌ YECKO - MVRDACITY", views: 1535739}
+    - {id: Z_S9IM7vxeE, title: "Bonilla ❌ CDOBLETA ❌ Liiro Demon - Antes De Mis 18", views: 656856}
+
+# Patrones aprendidos (punto de partida; `factory learn` los recalcula)
+patterns:
+  best_duration_s: [10, 21]
+  title_templates:
+    - "{ARTISTA} {acción dramática} {emoji}"
+    - "{SERIE} CORE {n}:"
+    - "Yo cuando {situación} 😂"
+    - "¿Qué opinas? 👀 {tema}"
+    - "Antes de {X}, {ARTISTA} {dato sorprendente} 🔥"
+  title_rules:
+    - "Nombre del artista en MAYÚSCULAS"
+    - "1-2 emojis máximo al final"
+    - "Evitar títulos formados solo por hashtags"
+    - "Máximo 70 caracteres visibles antes de hashtags"
+  hashtags_base: ["#shorts", "#reggaeton", "#musicaurbana"]
+  avoid:
+    - "Reflexión/motivación genérica (fuera de nicho)"
+    - "Clips de más de 60 s"
+    - "Material audiovisual de terceros sin autorización"
