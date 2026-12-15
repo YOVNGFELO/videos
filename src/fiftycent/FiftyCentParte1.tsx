@@ -15,60 +15,48 @@ import { C, FONT, FPS } from "../style/theme";
 import { Big, Captions, Counter, FilmLook, Flash, Header, MotionBg, Photo, Punch, SlideUp, Tag } from "../style/fx";
 
 // Hechos y fuentes: projects/50cent-parte1/guion.json
-type SceneDef = { id: string; text: string; min?: number };
+// Narración (voz clonada del propietario): projects/50cent-parte1/narracion.json → tools/make_voice.py
+import timing from "../../public/audio/voice/timing.json";
 
-const SCENES: SceneDef[] = [
-  { id: "hook", text: "Le dispararon nueve veces… y sobrevivió.", min: 2.8 },
-  { id: "id", text: "Curtis Jackson nació en 1975 en South Jamaica, Queens." },
-  { id: "padre", text: "Nunca conoció a su padre." },
-  { id: "madre", text: "Su madre, Sabrina, murió en un incendio cuando él tenía 8 años." },
-  { id: "calle", text: "Lo criaron sus abuelos. A los 11 boxeaba… y a los 12 ya vendía drogas." },
-  { id: "arresto", text: "En 1994 lo arrestan: seis meses en un campamento militar." },
-  { id: "nombre", text: "Ahí nace 50 Cent: su símbolo de cambio." },
-  { id: "jmj", text: "Jam Master Jay, de Run-DMC, le enseña a escribir canciones." },
-  { id: "columbia", text: "1999: firma con Columbia y graba 36 canciones en dos semanas." },
-  { id: "rob", text: "Su tema How to Rob revienta la calle." },
-  { id: "disparos", text: "Pero el 24 de mayo del 2000… nueve balas.", min: 4.2 },
-  { id: "outro", text: "¿Cómo sobrevivió? Comenta 50 y sale la parte 2.", min: 3.2 },
-];
-
-const WORD = 0.36 * FPS; // segundos por palabra (lectura cómoda sin voz)
-const LEAD = 5; // frames antes del primer subtítulo
-const TAIL = 14; // frames tras la última palabra
+type W = { w: string; start: number; end: number };
+const ORDER = ["hook", "id", "padre", "madre", "calle", "arresto", "nombre", "jmj", "columbia", "rob", "disparos", "outro"] as const;
+const LEAD: Record<string, number> = { hook: 8 }; // frames antes de que hable (por defecto 4)
+const TAIL: Record<string, number> = { disparos: 52, outro: 36 }; // frames tras la última palabra (por defecto 6)
 
 const timeline = (() => {
   let t = 0;
-  return SCENES.map((s) => {
-    const ws = s.text.split(/\s+/);
-    const words = ws.map((w, i) => {
-      const extra = /[….:,?]$/.test(ws[i - 1] ?? "") ? 6 : 0; // pausa tras puntuación
-      return { w, extra };
-    });
-    let cur = t + LEAD;
-    const timed = words.map(({ w, extra }) => {
-      cur += extra;
-      const start = Math.round(cur);
-      cur += WORD + Math.max(0, w.length - 7) * 0.9;
-      return { w, start, end: Math.round(cur) };
-    });
-    const len = Math.max(Math.round(cur - t + TAIL), Math.round((s.min ?? 0) * FPS));
-    const groups = [];
-    for (let i = 0; i < timed.length; i += 3) {
-      const ws3 = timed.slice(i, i + 3);
-      const next = timed[i + 3];
-      groups.push({ words: ws3, until: next ? next.start : t + len - 2 });
+  return ORDER.map((id) => {
+    const tm = (timing as Record<string, { duration: number; words: W[] }>)[id];
+    const lead = LEAD[id] ?? 4;
+    const words = tm.words.map((x) => ({
+      w: x.w,
+      start: t + lead + Math.round(x.start * FPS),
+      end: t + lead + Math.round(x.end * FPS),
+    }));
+    const dur = lead + Math.ceil(tm.duration * FPS) + (TAIL[id] ?? 6);
+    const groups: { words: W[]; until: number }[] = [];
+    for (let i = 0; i < words.length; i += 3) {
+      const next = words[i + 3];
+      groups.push({ words: words.slice(i, i + 3), until: next ? next.start : t + dur - 1 });
     }
-    const out = { ...s, from: t, dur: len, words: timed, groups };
-    t += len;
+    // cue("ocho") → frame relativo a la escena en que se dice esa palabra
+    const from = t;
+    const cue = (w: string) => {
+      const hit = words.find((x) => x.w.toLowerCase().includes(w.toLowerCase()));
+      return hit ? hit.start - from : 0;
+    };
+    const out = { id, from, dur, lead, words, groups, cue };
+    t += dur;
     return out;
   });
 })();
 
-export const totalFrames = timeline[timeline.length - 1].from + timeline[timeline.length - 1].dur + 20;
+export const totalFrames = timeline[timeline.length - 1].from + timeline[timeline.length - 1].dur + 10;
+type SceneProps = { dur: number; cue: (w: string) => number };
 
 /* ---------- Escenas ---------- */
 
-const Hook: React.FC<{ dur: number }> = ({ dur }) => {
+const Hook: React.FC<SceneProps> = ({ dur }) => {
   const f = useCurrentFrame();
   const shake = f < 10 ? (random(`h${f}`) - 0.5) * 30 : 0;
   return (
@@ -88,7 +76,7 @@ const Hook: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
-const IdCard: React.FC<{ dur: number }> = ({ dur }) => {
+const IdCard: React.FC<SceneProps> = ({ dur }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = spring({ frame: f, fps, config: { damping: 15 } });
@@ -159,7 +147,7 @@ const Padre: React.FC = () => {
   );
 };
 
-const Madre: React.FC<{ dur: number }> = ({ dur }) => {
+const Madre: React.FC<SceneProps> = ({ cue }) => {
   const f = useCurrentFrame();
   const glow = 0.6 + Math.sin(f / 3) * 0.2 + random(`m${f}`) * 0.15;
   return (
@@ -177,9 +165,9 @@ const Madre: React.FC<{ dur: number }> = ({ dur }) => {
         <SlideUp>
           <Big size={64} color={C.grey}>SABRINA JACKSON</Big>
         </SlideUp>
-        <Punch delay={Math.round(dur * 0.45)}>
+        <Punch delay={cue("ocho")}>
           <Big size={420} color={C.yellow} style={{ marginTop: 20 }}>
-            <Counter to={8} dur={14} delay={Math.round(dur * 0.45)} />
+            <Counter to={8} dur={10} delay={cue("ocho")} />
           </Big>
           <Big size={110}>AÑOS</Big>
         </Punch>
@@ -188,20 +176,20 @@ const Madre: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
-const Calle: React.FC<{ dur: number }> = ({ dur }) => {
+const Calle: React.FC<SceneProps> = ({ dur, cue }) => {
   const f = useCurrentFrame();
   const steps = [
     { age: "8", label: "ABUELOS" },
     { age: "11", label: "BOXEO" },
     { age: "12", label: "LA CALLE" },
   ];
-  const lineP = interpolate(f, [5, dur * 0.85], [0, 1], { extrapolateRight: "clamp" });
+  const lineP = interpolate(f, [cue("abuelos"), cue("doce")], [0, 1], { extrapolateRight: "clamp" });
   return (
     <AbsoluteFill>
       <MotionBg />
       <div style={{ position: "absolute", left: 180, top: 470, width: 10, height: 760 * lineP, background: C.yellow }} />
       {steps.map((s, i) => {
-        const d = Math.round(5 + (i * dur * 0.8) / 3);
+        const d = cue(["abuelos", "once", "doce"][i]) - 2;
         return (
           <div key={i} style={{ position: "absolute", left: 120, top: 440 + i * 280, display: "flex", alignItems: "center", gap: 50 }}>
             <Punch delay={d}>
@@ -233,9 +221,9 @@ const Calle: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
-const Arresto: React.FC<{ dur: number }> = ({ dur }) => {
+const Arresto: React.FC<SceneProps> = ({ dur, cue }) => {
   const f = useCurrentFrame();
-  const bars = interpolate(f, [dur * 0.45, dur * 0.65], [-1920, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const bars = interpolate(f, [cue("campamento") - 4, cue("campamento") + 8], [-1920, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill>
       <Photo src="media/50_Cent_(Cropped).jpg" dur={dur} bw from={1.15} to={1.3} focusY="25%" />
@@ -246,7 +234,7 @@ const Arresto: React.FC<{ dur: number }> = ({ dur }) => {
             <Counter to={29} dur={8} pad={2} />·06·<Counter to={1994} dur={12} />
           </Big>
         </Punch>
-        <Punch delay={10} style={{ marginTop: 40 }}>
+        <Punch delay={cue("arrestan")} style={{ marginTop: 40 }}>
           <div
             style={{
               display: "inline-block",
@@ -273,11 +261,11 @@ const Arresto: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
-const Nombre: React.FC<{ dur: number }> = ({ dur }) => {
+const Nombre: React.FC<SceneProps> = ({ cue }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const spin = interpolate(f, [0, dur * 0.5], [0, 1080], { extrapolateRight: "clamp", easing: (t) => 1 - Math.pow(1 - t, 3) });
-  const logo = spring({ frame: f - dur * 0.45, fps, config: { damping: 11 } });
+  const spin = interpolate(f, [0, cue("50")], [0, 1080], { extrapolateRight: "clamp", easing: (t) => 1 - Math.pow(1 - t, 3) });
+  const logo = spring({ frame: f - cue("50"), fps, config: { damping: 11 } });
   return (
     <AbsoluteFill>
       <MotionBg />
@@ -313,7 +301,7 @@ const Nombre: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
-const JamMasterJay: React.FC<{ dur: number }> = ({ dur }) => {
+const JamMasterJay: React.FC<SceneProps> = ({ cue }) => {
   const f = useCurrentFrame();
   const beat = Math.floor(f / 10) % 4;
   return (
@@ -356,7 +344,7 @@ const JamMasterJay: React.FC<{ dur: number }> = ({ dur }) => {
         ))}
       </div>
       <div style={{ position: "absolute", top: 1100, width: "100%", textAlign: "center" }}>
-        <SlideUp delay={Math.round(dur * 0.4)}>
+        <SlideUp delay={cue("compases")}>
           <Big size={58} color={C.white}>COMPASES · COROS · ESTRUCTURA</Big>
         </SlideUp>
       </div>
@@ -364,7 +352,7 @@ const JamMasterJay: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
-const Columbia: React.FC = () => (
+const Columbia: React.FC<SceneProps> = ({ cue }) => (
   <AbsoluteFill>
     <MotionBg />
     <div style={{ position: "absolute", top: 400, width: "100%" }}>
@@ -373,18 +361,18 @@ const Columbia: React.FC = () => (
       </Punch>
       <Punch delay={8}>
         <Big size={380} color={C.yellow} style={{ marginTop: 30 }}>
-          <Counter to={36} dur={30} delay={8} />
+          <Counter to={36} dur={24} delay={cue("treinta")} />
         </Big>
       </Punch>
       <Big size={100}>CANCIONES</Big>
-      <SlideUp delay={30}>
+      <SlideUp delay={cue("semanas")}>
         <Big size={80} color={C.grey} style={{ marginTop: 16 }}>EN 2 SEMANAS</Big>
       </SlideUp>
     </div>
   </AbsoluteFill>
 );
 
-const HowToRob: React.FC<{ dur: number }> = ({ dur }) => {
+const HowToRob: React.FC<SceneProps> = ({ cue }) => {
   const f = useCurrentFrame();
   const rot = f * 6;
   return (
@@ -430,7 +418,7 @@ const HowToRob: React.FC<{ dur: number }> = ({ dur }) => {
         </Punch>
       </div>
       <div style={{ position: "absolute", top: 1100, width: "100%", textAlign: "center" }}>
-        <SlideUp delay={Math.round(dur * 0.3)}>
+        <SlideUp delay={cue("revienta")}>
           <Big size={86}>ÉXITO UNDERGROUND</Big>
         </SlideUp>
       </div>
@@ -463,15 +451,15 @@ const BulletHoles: React.FC<{ count: number; start: number; every?: number; spre
   );
 };
 
-const Disparos: React.FC<{ dur: number }> = ({ dur }) => {
+const Disparos: React.FC<SceneProps> = ({ cue }) => {
   const f = useCurrentFrame();
-  const shotsAt = Math.round(dur * 0.45);
+  const shotsAt = cue("nueve");
   const n = Math.max(0, Math.min(9, Math.floor((f - shotsAt) / 4) + 1));
   const shake = f >= shotsAt && f < shotsAt + 40 ? (random(`d${f}`) - 0.5) * 36 : 0;
   return (
     <AbsoluteFill style={{ transform: `translate(${shake}px,${-shake / 2}px)` }}>
       <AbsoluteFill style={{ background: "#000" }} />
-      <div style={{ position: "absolute", top: 520, width: "100%" }}>
+      <div style={{ position: "absolute", top: 400, width: "100%" }}>
         <SlideUp>
           <Big size={80} color={C.grey}>24 DE MAYO</Big>
         </SlideUp>
@@ -480,7 +468,7 @@ const Disparos: React.FC<{ dur: number }> = ({ dur }) => {
         </Punch>
       </div>
       {f >= shotsAt && (
-        <div style={{ position: "absolute", top: 1080, width: "100%" }}>
+        <div style={{ position: "absolute", top: 930, width: "100%" }}>
           <Big size={150} color={C.red}>
             {n} {n === 1 ? "BALA" : "BALAS"}
           </Big>
@@ -494,7 +482,7 @@ const Disparos: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
-const Outro: React.FC<{ dur: number }> = ({ dur }) => {
+const Outro: React.FC<SceneProps> = ({ dur }) => {
   const f = useCurrentFrame();
   const pulse = 1 + Math.sin(f / 5) * 0.04;
   return (
@@ -518,7 +506,7 @@ const Outro: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
-const RENDER: Record<string, React.FC<{ dur: number }>> = {
+const RENDER: Record<string, React.FC<SceneProps>> = {
   hook: Hook,
   id: IdCard,
   padre: Padre,
@@ -544,22 +532,25 @@ const SceneWrap: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 export const FiftyCentParte1: React.FC = () => {
   const allGroups = timeline.flatMap((s) => s.groups);
   const shotScene = timeline.find((s) => s.id === "disparos")!;
-  const shotsAt = shotScene.from + Math.round(shotScene.dur * 0.45);
+  const shotsAt = shotScene.from + shotScene.cue("nueve");
   return (
     <AbsoluteFill style={{ background: C.bg }}>
-      <Audio src={staticFile("audio/beat.wav")} volume={0.55} />
+      <Audio src={staticFile("audio/beat.wav")} volume={0.2} />
       {timeline.map((s, i) => {
         const Comp = RENDER[s.id];
         return (
           <React.Fragment key={s.id}>
             <Sequence from={s.from} durationInFrames={s.dur}>
               <SceneWrap>
-                <Comp dur={s.dur} />
+                <Comp dur={s.dur} cue={s.cue} />
               </SceneWrap>
+            </Sequence>
+            <Sequence from={s.from + s.lead} durationInFrames={s.dur}>
+              <Audio src={staticFile(`audio/voice/${s.id}.mp3`)} volume={1} />
             </Sequence>
             {i > 0 && (
               <Sequence from={Math.max(0, s.from - 8)} durationInFrames={30}>
-                <Audio src={staticFile("audio/whoosh.wav")} volume={0.5} />
+                <Audio src={staticFile("audio/whoosh.wav")} volume={0.3} />
               </Sequence>
             )}
           </React.Fragment>

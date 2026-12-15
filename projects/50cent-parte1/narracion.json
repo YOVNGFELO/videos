@@ -1,0 +1,64 @@
+{
+  "voice_id": "4Fq6AOTgNDuWGKk0OowE",
+  "voice_name": "JOHAN FELIPE (voz clonada del propietario)",
+  "model_id": "eleven_multilingual_v2",
+  "voice_settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.85,
+    "style": 0.35,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "say": "A este hombre le dispararon nueve veces… y sobrevivió."
+    },
+    {
+      "id": "id",
+      "say": "Curtis Jackson nació en 1975, en South Jamaica, Queens."
+    },
+    {
+      "id": "padre",
+      "say": "Nunca conoció a su padre."
+    },
+    {
+      "id": "madre",
+      "say": "Su madre, Sabrina, murió en un incendio cuando él tenía apenas ocho años."
+    },
+    {
+      "id": "calle",
+      "say": "Lo criaron sus abuelos. A los once años boxeaba… y a los doce ya vendía drogas."
+    },
+    {
+      "id": "arresto",
+      "say": "En 1994 lo arrestan, y pasa seis meses en un campamento militar."
+    },
+    {
+      "id": "nombre",
+      "say": "Ahí nace Fifty Cent: un nombre que para él significaba cambio.",
+      "show": "Ahí nace 50 Cent: un nombre que para él significaba cambio."
+    },
+    {
+      "id": "jmj",
+      "say": "Jam Master Jay, de Run-DMC, le enseña a contar compases y a escribir coros."
+    },
+    {
+      "id": "columbia",
+      "say": "En 1999 firma con Columbia, y graba treinta y seis canciones en solo dos semanas."
+    },
+    {
+      "id": "rob",
+      "say": "Su tema How to Rob revienta la calle."
+    },
+    {
+      "id": "disparos",
+      "say": "Pero el veinticuatro de mayo del dos mil… le cayeron nueve balas.",
+      "show": "Pero el 24 de mayo del dos mil… le cayeron nueve balas."
+    },
+    {
+      "id": "outro",
+      "say": "¿Cómo sobrevivió? Comenta cincuenta y te traigo la parte dos.",
+      "show": "¿Cómo sobrevivió? Comenta “50” y te traigo la parte dos."
+    }
+  ]
+}

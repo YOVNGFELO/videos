@@ -4,6 +4,7 @@
 |---|---|---|
 | Foto `public/media/50_Cent_(2024).jpg` | https://commons.wikimedia.org/wiki/File:50_Cent_(2024).jpg | CC BY 3.0 (según Commons) |
 | Foto `public/media/50_Cent_(Cropped).jpg` | https://commons.wikimedia.org/wiki/File:50_Cent_(Cropped).jpg (autor: Mrjoshuawells) | **Pendiente de confirmar** en la página de Commons (no se pudo consultar por límite de peticiones) |
+| Narración (`public/audio/voice/`) | Voz clonada "JOHAN FELIPE" del propietario en ElevenLabs (`tools/make_voice.py`) | Propia |
 | Música y efectos (`public/audio/*.wav`) | Sintetizados por `tools/make_audio.py` | Propios |
 | Gráficos, animaciones y textos | Originales (Remotion) | Propios |
 | Tipografía Montserrat | Paquete `fonts-montserrat` | SIL Open Font License |

@@ -1,0 +1,1438 @@
+{
+ "hook": {
+  "key": "adc269e75041",
+  "duration": 3.715,
+  "say_words": [
+   {
+    "w": "A",
+    "start": 0.0,
+    "end": 0.464
+   },
+   {
+    "w": "este",
+    "start": 0.511,
+    "end": 0.685
+   },
+   {
+    "w": "hombre",
+    "start": 0.731,
+    "end": 0.964
+   },
+   {
+    "w": "le",
+    "start": 1.01,
+    "end": 1.103
+   },
+   {
+    "w": "dispararon",
+    "start": 1.138,
+    "end": 1.649
+   },
+   {
+    "w": "nueve",
+    "start": 1.683,
+    "end": 2.043
+   },
+   {
+    "w": "veces…",
+    "start": 2.101,
+    "end": 2.531
+   },
+   {
+    "w": "y",
+    "start": 2.554,
+    "end": 2.624
+   },
+   {
+    "w": "sobrevivió.",
+    "start": 2.694,
+    "end": 3.715
+   }
+  ],
+  "words": [
+   {
+    "w": "A",
+    "start": 0.0,
+    "end": 0.464
+   },
+   {
+    "w": "este",
+    "start": 0.511,
+    "end": 0.685
+   },
+   {
+    "w": "hombre",
+    "start": 0.731,
+    "end": 0.964
+   },
+   {
+    "w": "le",
+    "start": 1.01,
+    "end": 1.103
+   },
+   {
+    "w": "dispararon",
+    "start": 1.138,
+    "end": 1.649
+   },
+   {
+    "w": "nueve",
+    "start": 1.683,
+    "end": 2.043
+   },
+   {
+    "w": "veces…",
+    "start": 2.101,
+    "end": 2.531
+   },
+   {
+    "w": "y",
+    "start": 2.554,
+    "end": 2.624
+   },
+   {
+    "w": "sobrevivió.",
+    "start": 2.694,
+    "end": 3.715
+   }
+  ]
+ },
+ "id": {
+  "key": "b132c3e06378",
+  "duration": 4.319,
+  "say_words": [
+   {
+    "w": "Curtis",
+    "start": 0.0,
+    "end": 0.499
+   },
+   {
+    "w": "Jackson",
+    "start": 0.534,
+    "end": 0.859
+   },
+   {
+    "w": "nació",
+    "start": 0.882,
+    "end": 1.231
+   },
+   {
+    "w": "en",
+    "start": 1.3,
+    "end": 1.382
+   },
+   {
+    "w": "1975,",
+    "start": 1.451,
+    "end": 2.67
+   },
+   {
+    "w": "en",
+    "start": 2.694,
+    "end": 2.763
+   },
+   {
+    "w": "South",
+    "start": 2.821,
+    "end": 3.042
+   },
+   {
+    "w": "Jamaica,",
+    "start": 3.1,
+    "end": 3.646
+   },
+   {
+    "w": "Queens.",
+    "start": 3.68,
+    "end": 4.319
+   }
+  ],
+  "words": [
+   {
+    "w": "Curtis",
+    "start": 0.0,
+    "end": 0.499
+   },
+   {
+    "w": "Jackson",
+    "start": 0.534,
+    "end": 0.859
+   },
+   {
+    "w": "nació",
+    "start": 0.882,
+    "end": 1.231
+   },
+   {
+    "w": "en",
+    "start": 1.3,
+    "end": 1.382
+   },
+   {
+    "w": "1975,",
+    "start": 1.451,
+    "end": 2.67
+   },
+   {
+    "w": "en",
+    "start": 2.694,
+    "end": 2.763
+   },
+   {
+    "w": "South",
+    "start": 2.821,
+    "end": 3.042
+   },
+   {
+    "w": "Jamaica,",
+    "start": 3.1,
+    "end": 3.646
+   },
+   {
+    "w": "Queens.",
+    "start": 3.68,
+    "end": 4.319
+   }
+  ]
+ },
+ "padre": {
+  "key": "92c96e9284e2",
+  "duration": 1.625,
+  "say_words": [
+   {
+    "w": "Nunca",
+    "start": 0.0,
+    "end": 0.383
+   },
+   {
+    "w": "conoció",
+    "start": 0.43,
+    "end": 0.778
+   },
+   {
+    "w": "a",
+    "start": 0.813,
+    "end": 0.836
+   },
+   {
+    "w": "su",
+    "start": 0.871,
+    "end": 0.964
+   },
+   {
+    "w": "padre.",
+    "start": 1.01,
+    "end": 1.625
+   }
+  ],
+  "words": [
+   {
+    "w": "Nunca",
+    "start": 0.0,
+    "end": 0.383
+   },
+   {
+    "w": "conoció",
+    "start": 0.43,
+    "end": 0.778
+   },
+   {
+    "w": "a",
+    "start": 0.813,
+    "end": 0.836
+   },
+   {
+    "w": "su",
+    "start": 0.871,
+    "end": 0.964
+   },
+   {
+    "w": "padre.",
+    "start": 1.01,
+    "end": 1.625
+   }
+  ]
+ },
+ "madre": {
+  "key": "12a161388932",
+  "duration": 4.83,
+  "say_words": [
+   {
+    "w": "Su",
+    "start": 0.0,
+    "end": 0.221
+   },
+   {
+    "w": "madre,",
+    "start": 0.302,
+    "end": 0.836
+   },
+   {
+    "w": "Sabrina,",
+    "start": 0.952,
+    "end": 1.718
+   },
+   {
+    "w": "murió",
+    "start": 1.765,
+    "end": 2.043
+   },
+   {
+    "w": "en",
+    "start": 2.067,
+    "end": 2.136
+   },
+   {
+    "w": "un",
+    "start": 2.206,
+    "end": 2.264
+   },
+   {
+    "w": "incendio",
+    "start": 2.334,
+    "end": 2.775
+   },
+   {
+    "w": "cuando",
+    "start": 2.833,
+    "end": 3.17
+   },
+   {
+    "w": "él",
+    "start": 3.204,
+    "end": 3.262
+   },
+   {
+    "w": "tenía",
+    "start": 3.32,
+    "end": 3.576
+   },
+   {
+    "w": "apenas",
+    "start": 3.611,
+    "end": 3.982
+   },
+   {
+    "w": "ocho",
+    "start": 4.04,
+    "end": 4.249
+   },
+   {
+    "w": "años.",
+    "start": 4.307,
+    "end": 4.83
+   }
+  ],
+  "words": [
+   {
+    "w": "Su",
+    "start": 0.0,
+    "end": 0.221
+   },
+   {
+    "w": "madre,",
+    "start": 0.302,
+    "end": 0.836
+   },
+   {
+    "w": "Sabrina,",
+    "start": 0.952,
+    "end": 1.718
+   },
+   {
+    "w": "murió",
+    "start": 1.765,
+    "end": 2.043
+   },
+   {
+    "w": "en",
+    "start": 2.067,
+    "end": 2.136
+   },
+   {
+    "w": "un",
+    "start": 2.206,
+    "end": 2.264
+   },
+   {
+    "w": "incendio",
+    "start": 2.334,
+    "end": 2.775
+   },
+   {
+    "w": "cuando",
+    "start": 2.833,
+    "end": 3.17
+   },
+   {
+    "w": "él",
+    "start": 3.204,
+    "end": 3.262
+   },
+   {
+    "w": "tenía",
+    "start": 3.32,
+    "end": 3.576
+   },
+   {
+    "w": "apenas",
+    "start": 3.611,
+    "end": 3.982
+   },
+   {
+    "w": "ocho",
+    "start": 4.04,
+    "end": 4.249
+   },
+   {
+    "w": "años.",
+    "start": 4.307,
+    "end": 4.83
+   }
+  ]
+ },
+ "calle": {
+  "key": "64de6c10fe0b",
+  "duration": 5.062,
+  "say_words": [
+   {
+    "w": "Lo",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "w": "criaron",
+    "start": 0.348,
+    "end": 0.708
+   },
+   {
+    "w": "sus",
+    "start": 0.743,
+    "end": 0.894
+   },
+   {
+    "w": "abuelos.",
+    "start": 0.987,
+    "end": 1.533
+   },
+   {
+    "w": "A",
+    "start": 1.567,
+    "end": 1.614
+   },
+   {
+    "w": "los",
+    "start": 1.695,
+    "end": 1.811
+   },
+   {
+    "w": "once",
+    "start": 1.881,
+    "end": 2.125
+   },
+   {
+    "w": "años",
+    "start": 2.183,
+    "end": 2.508
+   },
+   {
+    "w": "boxeaba…",
+    "start": 2.554,
+    "end": 3.158
+   },
+   {
+    "w": "y",
+    "start": 3.251,
+    "end": 3.286
+   },
+   {
+    "w": "a",
+    "start": 3.32,
+    "end": 3.355
+   },
+   {
+    "w": "los",
+    "start": 3.39,
+    "end": 3.506
+   },
+   {
+    "w": "doce",
+    "start": 3.541,
+    "end": 3.762
+   },
+   {
+    "w": "ya",
+    "start": 3.82,
+    "end": 3.936
+   },
+   {
+    "w": "vendía",
+    "start": 3.959,
+    "end": 4.331
+   },
+   {
+    "w": "drogas.",
+    "start": 4.365,
+    "end": 5.062
+   }
+  ],
+  "words": [
+   {
+    "w": "Lo",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "w": "criaron",
+    "start": 0.348,
+    "end": 0.708
+   },
+   {
+    "w": "sus",
+    "start": 0.743,
+    "end": 0.894
+   },
+   {
+    "w": "abuelos.",
+    "start": 0.987,
+    "end": 1.533
+   },
+   {
+    "w": "A",
+    "start": 1.567,
+    "end": 1.614
+   },
+   {
+    "w": "los",
+    "start": 1.695,
+    "end": 1.811
+   },
+   {
+    "w": "once",
+    "start": 1.881,
+    "end": 2.125
+   },
+   {
+    "w": "años",
+    "start": 2.183,
+    "end": 2.508
+   },
+   {
+    "w": "boxeaba…",
+    "start": 2.554,
+    "end": 3.158
+   },
+   {
+    "w": "y",
+    "start": 3.251,
+    "end": 3.286
+   },
+   {
+    "w": "a",
+    "start": 3.32,
+    "end": 3.355
+   },
+   {
+    "w": "los",
+    "start": 3.39,
+    "end": 3.506
+   },
+   {
+    "w": "doce",
+    "start": 3.541,
+    "end": 3.762
+   },
+   {
+    "w": "ya",
+    "start": 3.82,
+    "end": 3.936
+   },
+   {
+    "w": "vendía",
+    "start": 3.959,
+    "end": 4.331
+   },
+   {
+    "w": "drogas.",
+    "start": 4.365,
+    "end": 5.062
+   }
+  ]
+ },
+ "arresto": {
+  "key": "8b8fb23edbce",
+  "duration": 5.062,
+  "say_words": [
+   {
+    "w": "En",
+    "start": 0.0,
+    "end": 0.267
+   },
+   {
+    "w": "1994",
+    "start": 0.313,
+    "end": 1.474
+   },
+   {
+    "w": "lo",
+    "start": 1.649,
+    "end": 1.741
+   },
+   {
+    "w": "arrestan,",
+    "start": 1.765,
+    "end": 2.415
+   },
+   {
+    "w": "y",
+    "start": 2.461,
+    "end": 2.577
+   },
+   {
+    "w": "pasa",
+    "start": 2.67,
+    "end": 2.926
+   },
+   {
+    "w": "seis",
+    "start": 2.961,
+    "end": 3.135
+   },
+   {
+    "w": "meses",
+    "start": 3.193,
+    "end": 3.471
+   },
+   {
+    "w": "en",
+    "start": 3.506,
+    "end": 3.576
+   },
+   {
+    "w": "un",
+    "start": 3.692,
+    "end": 3.773
+   },
+   {
+    "w": "campamento",
+    "start": 3.831,
+    "end": 4.342
+   },
+   {
+    "w": "militar.",
+    "start": 4.389,
+    "end": 5.062
+   }
+  ],
+  "words": [
+   {
+    "w": "En",
+    "start": 0.0,
+    "end": 0.267
+   },
+   {
+    "w": "1994",
+    "start": 0.313,
+    "end": 1.474
+   },
+   {
+    "w": "lo",
+    "start": 1.649,
+    "end": 1.741
+   },
+   {
+    "w": "arrestan,",
+    "start": 1.765,
+    "end": 2.415
+   },
+   {
+    "w": "y",
+    "start": 2.461,
+    "end": 2.577
+   },
+   {
+    "w": "pasa",
+    "start": 2.67,
+    "end": 2.926
+   },
+   {
+    "w": "seis",
+    "start": 2.961,
+    "end": 3.135
+   },
+   {
+    "w": "meses",
+    "start": 3.193,
+    "end": 3.471
+   },
+   {
+    "w": "en",
+    "start": 3.506,
+    "end": 3.576
+   },
+   {
+    "w": "un",
+    "start": 3.692,
+    "end": 3.773
+   },
+   {
+    "w": "campamento",
+    "start": 3.831,
+    "end": 4.342
+   },
+   {
+    "w": "militar.",
+    "start": 4.389,
+    "end": 5.062
+   }
+  ]
+ },
+ "nombre": {
+  "key": "a43dce9327d5",
+  "duration": 4.319,
+  "say_words": [
+   {
+    "w": "Ahí",
+    "start": 0.0,
+    "end": 0.801
+   },
+   {
+    "w": "nace",
+    "start": 0.859,
+    "end": 1.289
+   },
+   {
+    "w": "Fifty",
+    "start": 1.37,
+    "end": 1.695
+   },
+   {
+    "w": "Cent:",
+    "start": 1.73,
+    "end": 2.02
+   },
+   {
+    "w": "un",
+    "start": 2.067,
+    "end": 2.171
+   },
+   {
+    "w": "nombre",
+    "start": 2.194,
+    "end": 2.426
+   },
+   {
+    "w": "que",
+    "start": 2.473,
+    "end": 2.554
+   },
+   {
+    "w": "para",
+    "start": 2.601,
+    "end": 2.833
+   },
+   {
+    "w": "él",
+    "start": 2.879,
+    "end": 2.961
+   },
+   {
+    "w": "significaba",
+    "start": 3.007,
+    "end": 3.587
+   },
+   {
+    "w": "cambio.",
+    "start": 3.646,
+    "end": 4.319
+   }
+  ],
+  "words": [
+   {
+    "w": "Ahí",
+    "start": 0.0,
+    "end": 0.801
+   },
+   {
+    "w": "nace",
+    "start": 0.859,
+    "end": 1.289
+   },
+   {
+    "w": "50",
+    "start": 1.37,
+    "end": 1.695
+   },
+   {
+    "w": "Cent:",
+    "start": 1.73,
+    "end": 2.02
+   },
+   {
+    "w": "un",
+    "start": 2.067,
+    "end": 2.171
+   },
+   {
+    "w": "nombre",
+    "start": 2.194,
+    "end": 2.426
+   },
+   {
+    "w": "que",
+    "start": 2.473,
+    "end": 2.554
+   },
+   {
+    "w": "para",
+    "start": 2.601,
+    "end": 2.833
+   },
+   {
+    "w": "él",
+    "start": 2.879,
+    "end": 2.961
+   },
+   {
+    "w": "significaba",
+    "start": 3.007,
+    "end": 3.587
+   },
+   {
+    "w": "cambio.",
+    "start": 3.646,
+    "end": 4.319
+   }
+  ]
+ },
+ "jmj": {
+  "key": "5201d68dd776",
+  "duration": 5.898,
+  "say_words": [
+   {
+    "w": "Jam",
+    "start": 0.0,
+    "end": 0.499
+   },
+   {
+    "w": "Master",
+    "start": 0.708,
+    "end": 1.091
+   },
+   {
+    "w": "Jay,",
+    "start": 1.173,
+    "end": 1.544
+   },
+   {
+    "w": "de",
+    "start": 1.66,
+    "end": 1.823
+   },
+   {
+    "w": "Run-DMC,",
+    "start": 1.904,
+    "end": 2.856
+   },
+   {
+    "w": "le",
+    "start": 2.914,
+    "end": 2.995
+   },
+   {
+    "w": "enseña",
+    "start": 3.019,
+    "end": 3.402
+   },
+   {
+    "w": "a",
+    "start": 3.437,
+    "end": 3.46
+   },
+   {
+    "w": "contar",
+    "start": 3.518,
+    "end": 3.855
+   },
+   {
+    "w": "compases",
+    "start": 3.924,
+    "end": 4.505
+   },
+   {
+    "w": "y",
+    "start": 4.598,
+    "end": 4.644
+   },
+   {
+    "w": "a",
+    "start": 4.69,
+    "end": 4.714
+   },
+   {
+    "w": "escribir",
+    "start": 4.737,
+    "end": 5.271
+   },
+   {
+    "w": "coros.",
+    "start": 5.329,
+    "end": 5.898
+   }
+  ],
+  "words": [
+   {
+    "w": "Jam",
+    "start": 0.0,
+    "end": 0.499
+   },
+   {
+    "w": "Master",
+    "start": 0.708,
+    "end": 1.091
+   },
+   {
+    "w": "Jay,",
+    "start": 1.173,
+    "end": 1.544
+   },
+   {
+    "w": "de",
+    "start": 1.66,
+    "end": 1.823
+   },
+   {
+    "w": "Run-DMC,",
+    "start": 1.904,
+    "end": 2.856
+   },
+   {
+    "w": "le",
+    "start": 2.914,
+    "end": 2.995
+   },
+   {
+    "w": "enseña",
+    "start": 3.019,
+    "end": 3.402
+   },
+   {
+    "w": "a",
+    "start": 3.437,
+    "end": 3.46
+   },
+   {
+    "w": "contar",
+    "start": 3.518,
+    "end": 3.855
+   },
+   {
+    "w": "compases",
+    "start": 3.924,
+    "end": 4.505
+   },
+   {
+    "w": "y",
+    "start": 4.598,
+    "end": 4.644
+   },
+   {
+    "w": "a",
+    "start": 4.69,
+    "end": 4.714
+   },
+   {
+    "w": "escribir",
+    "start": 4.737,
+    "end": 5.271
+   },
+   {
+    "w": "coros.",
+    "start": 5.329,
+    "end": 5.898
+   }
+  ]
+ },
+ "columbia": {
+  "key": "b570ce9fcd8c",
+  "duration": 5.759,
+  "say_words": [
+   {
+    "w": "En",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "w": "1999",
+    "start": 0.337,
+    "end": 1.625
+   },
+   {
+    "w": "firma",
+    "start": 1.776,
+    "end": 2.078
+   },
+   {
+    "w": "con",
+    "start": 2.136,
+    "end": 2.276
+   },
+   {
+    "w": "Columbia,",
+    "start": 2.334,
+    "end": 2.879
+   },
+   {
+    "w": "y",
+    "start": 2.914,
+    "end": 2.984
+   },
+   {
+    "w": "graba",
+    "start": 3.053,
+    "end": 3.297
+   },
+   {
+    "w": "treinta",
+    "start": 3.355,
+    "end": 3.657
+   },
+   {
+    "w": "y",
+    "start": 3.692,
+    "end": 3.715
+   },
+   {
+    "w": "seis",
+    "start": 3.762,
+    "end": 3.959
+   },
+   {
+    "w": "canciones",
+    "start": 4.017,
+    "end": 4.447
+   },
+   {
+    "w": "en",
+    "start": 4.493,
+    "end": 4.539
+   },
+   {
+    "w": "solo",
+    "start": 4.586,
+    "end": 4.818
+   },
+   {
+    "w": "dos",
+    "start": 4.853,
+    "end": 4.969
+   },
+   {
+    "w": "semanas.",
+    "start": 4.992,
+    "end": 5.759
+   }
+  ],
+  "words": [
+   {
+    "w": "En",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "w": "1999",
+    "start": 0.337,
+    "end": 1.625
+   },
+   {
+    "w": "firma",
+    "start": 1.776,
+    "end": 2.078
+   },
+   {
+    "w": "con",
+    "start": 2.136,
+    "end": 2.276
+   },
+   {
+    "w": "Columbia,",
+    "start": 2.334,
+    "end": 2.879
+   },
+   {
+    "w": "y",
+    "start": 2.914,
+    "end": 2.984
+   },
+   {
+    "w": "graba",
+    "start": 3.053,
+    "end": 3.297
+   },
+   {
+    "w": "treinta",
+    "start": 3.355,
+    "end": 3.657
+   },
+   {
+    "w": "y",
+    "start": 3.692,
+    "end": 3.715
+   },
+   {
+    "w": "seis",
+    "start": 3.762,
+    "end": 3.959
+   },
+   {
+    "w": "canciones",
+    "start": 4.017,
+    "end": 4.447
+   },
+   {
+    "w": "en",
+    "start": 4.493,
+    "end": 4.539
+   },
+   {
+    "w": "solo",
+    "start": 4.586,
+    "end": 4.818
+   },
+   {
+    "w": "dos",
+    "start": 4.853,
+    "end": 4.969
+   },
+   {
+    "w": "semanas.",
+    "start": 4.992,
+    "end": 5.759
+   }
+  ]
+ },
+ "rob": {
+  "key": "b0476f71e9c4",
+  "duration": 2.322,
+  "say_words": [
+   {
+    "w": "Su",
+    "start": 0.0,
+    "end": 0.244
+   },
+   {
+    "w": "tema",
+    "start": 0.313,
+    "end": 0.58
+   },
+   {
+    "w": "How",
+    "start": 0.639,
+    "end": 0.778
+   },
+   {
+    "w": "to",
+    "start": 0.824,
+    "end": 0.906
+   },
+   {
+    "w": "Rob",
+    "start": 0.987,
+    "end": 1.138
+   },
+   {
+    "w": "revienta",
+    "start": 1.207,
+    "end": 1.591
+   },
+   {
+    "w": "la",
+    "start": 1.637,
+    "end": 1.707
+   },
+   {
+    "w": "calle.",
+    "start": 1.753,
+    "end": 2.322
+   }
+  ],
+  "words": [
+   {
+    "w": "Su",
+    "start": 0.0,
+    "end": 0.244
+   },
+   {
+    "w": "tema",
+    "start": 0.313,
+    "end": 0.58
+   },
+   {
+    "w": "How",
+    "start": 0.639,
+    "end": 0.778
+   },
+   {
+    "w": "to",
+    "start": 0.824,
+    "end": 0.906
+   },
+   {
+    "w": "Rob",
+    "start": 0.987,
+    "end": 1.138
+   },
+   {
+    "w": "revienta",
+    "start": 1.207,
+    "end": 1.591
+   },
+   {
+    "w": "la",
+    "start": 1.637,
+    "end": 1.707
+   },
+   {
+    "w": "calle.",
+    "start": 1.753,
+    "end": 2.322
+   }
+  ]
+ },
+ "disparos": {
+  "key": "9e131c9c01cf",
+  "duration": 4.458,
+  "say_words": [
+   {
+    "w": "Pero",
+    "start": 0.0,
+    "end": 0.36
+   },
+   {
+    "w": "el",
+    "start": 0.383,
+    "end": 0.441
+   },
+   {
+    "w": "veinticuatro",
+    "start": 0.511,
+    "end": 1.3
+   },
+   {
+    "w": "de",
+    "start": 1.324,
+    "end": 1.37
+   },
+   {
+    "w": "mayo",
+    "start": 1.44,
+    "end": 1.823
+   },
+   {
+    "w": "del",
+    "start": 1.939,
+    "end": 2.125
+   },
+   {
+    "w": "dos",
+    "start": 2.194,
+    "end": 2.357
+   },
+   {
+    "w": "mil…",
+    "start": 2.415,
+    "end": 2.728
+   },
+   {
+    "w": "le",
+    "start": 2.902,
+    "end": 2.995
+   },
+   {
+    "w": "cayeron",
+    "start": 3.053,
+    "end": 3.437
+   },
+   {
+    "w": "nueve",
+    "start": 3.483,
+    "end": 3.82
+   },
+   {
+    "w": "balas.",
+    "start": 3.855,
+    "end": 4.458
+   }
+  ],
+  "words": [
+   {
+    "w": "Pero",
+    "start": 0.0,
+    "end": 0.36
+   },
+   {
+    "w": "el",
+    "start": 0.383,
+    "end": 0.441
+   },
+   {
+    "w": "24",
+    "start": 0.511,
+    "end": 1.3
+   },
+   {
+    "w": "de",
+    "start": 1.324,
+    "end": 1.37
+   },
+   {
+    "w": "mayo",
+    "start": 1.44,
+    "end": 1.823
+   },
+   {
+    "w": "del",
+    "start": 1.939,
+    "end": 2.125
+   },
+   {
+    "w": "dos",
+    "start": 2.194,
+    "end": 2.357
+   },
+   {
+    "w": "mil…",
+    "start": 2.415,
+    "end": 2.728
+   },
+   {
+    "w": "le",
+    "start": 2.902,
+    "end": 2.995
+   },
+   {
+    "w": "cayeron",
+    "start": 3.053,
+    "end": 3.437
+   },
+   {
+    "w": "nueve",
+    "start": 3.483,
+    "end": 3.82
+   },
+   {
+    "w": "balas.",
+    "start": 3.855,
+    "end": 4.458
+   }
+  ]
+ },
+ "outro": {
+  "key": "6bc00d650071",
+  "duration": 3.855,
+  "say_words": [
+   {
+    "w": "¿Cómo",
+    "start": 0.0,
+    "end": 0.348
+   },
+   {
+    "w": "sobrevivió?",
+    "start": 0.395,
+    "end": 1.231
+   },
+   {
+    "w": "Comenta",
+    "start": 1.265,
+    "end": 1.707
+   },
+   {
+    "w": "cincuenta",
+    "start": 1.753,
+    "end": 2.287
+   },
+   {
+    "w": "y",
+    "start": 2.334,
+    "end": 2.357
+   },
+   {
+    "w": "te",
+    "start": 2.415,
+    "end": 2.485
+   },
+   {
+    "w": "traigo",
+    "start": 2.531,
+    "end": 2.786
+   },
+   {
+    "w": "la",
+    "start": 2.833,
+    "end": 2.902
+   },
+   {
+    "w": "parte",
+    "start": 2.949,
+    "end": 3.286
+   },
+   {
+    "w": "dos.",
+    "start": 3.32,
+    "end": 3.855
+   }
+  ],
+  "words": [
+   {
+    "w": "¿Cómo",
+    "start": 0.0,
+    "end": 0.348
+   },
+   {
+    "w": "sobrevivió?",
+    "start": 0.395,
+    "end": 1.231
+   },
+   {
+    "w": "Comenta",
+    "start": 1.265,
+    "end": 1.707
+   },
+   {
+    "w": "“50”",
+    "start": 1.753,
+    "end": 2.287
+   },
+   {
+    "w": "y",
+    "start": 2.334,
+    "end": 2.357
+   },
+   {
+    "w": "te",
+    "start": 2.415,
+    "end": 2.485
+   },
+   {
+    "w": "traigo",
+    "start": 2.531,
+    "end": 2.786
+   },
+   {
+    "w": "la",
+    "start": 2.833,
+    "end": 2.902
+   },
+   {
+    "w": "parte",
+    "start": 2.949,
+    "end": 3.286
+   },
+   {
+    "w": "dos.",
+    "start": 3.32,
+    "end": 3.855
+   }
+  ]
+ }
+}
