@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "studio": "remotion studio src/index.ts",
+    "audio": "python3 tools/make_audio.py public/audio",
+    "render:50cent": "remotion render src/index.ts FiftyCentParte1 out/raw.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=320k && ffmpeg -y -i out/raw.mp4 -c:v copy -af \"volume=4.4dB,alimiter=limit=0.89:level=false,loudnorm=I=-14:TP=-1.0:LRA=11:linear=true\" -ar 48000 -c:a aac -b:a 320k out/50cent_parte1_short.mp4"
   },
   "keywords": [],
   "author": "",
